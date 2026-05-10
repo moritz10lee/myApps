@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>RoseMary — AI Reading Companion</title>
+    <meta name="description" content="RoseMary is your personal AI reading assistant. Learn to read English, practice pronunciation, and translate between languages." />
+
+    <!-- PWA / Add to Home Screen for iPhone -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="RoseMary" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#E8607A" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        background: #FFF9FB;
+        font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+        /* Safe area for iPhone notch/home bar */
+        padding-top: env(safe-area-inset-top);
+        padding-bottom: env(safe-area-inset-bottom);
+      }
+      #root { min-height: 100dvh; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
